@@ -1,0 +1,29 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007CFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0056CC;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F0F8FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="32" height="32" rx="6" fill="url(#bgGradient)"/>
+  
+  <!-- Garage/Payment icon - simplified car and payment symbol -->
+  <g fill="url(#iconGradient)">
+    <!-- Car body -->
+    <rect x="6" y="12" width="20" height="8" rx="2" fill="url(#iconGradient)"/>
+    
+    <!-- Car wheels -->
+    <circle cx="10" cy="22" r="2" fill="url(#iconGradient)"/>
+    <circle cx="22" cy="22" r="2" fill="url(#iconGradient)"/>
+    
+    <!-- Payment symbol (dollar sign) -->
+    <text x="16" y="20" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="url(#iconGradient)" text-anchor="middle">$</text>
+  </g>
+</svg>
